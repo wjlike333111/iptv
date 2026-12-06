@@ -32,5 +32,5 @@
     
     
     "lives":[
-    {"name":"cainisi","type":0,"url":"https://gitee.com/wjlike/xy831/raw/master/tvbox.txt","playerType":1,"ua":"okhttp/3.15","epg":"http://epg.112114.xyz/?ch={name}&date={date}","logo":"https://epg.112114.xyz/logo/{name}.png"}]
+    {"name":"cainisi","type":0,"url":"https://raw.githubusercontent.com/wjlike333111/iptv/refs/heads/main/tvbox.txt","playerType":1,"ua":"okhttp/3.15","epg":"http://epg.112114.xyz/?ch={name}&date={date}","logo":"https://epg.112114.xyz/logo/{name}.png"}]
     }
